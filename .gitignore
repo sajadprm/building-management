@@ -1,0 +1,23 @@
+# Laravel
+/vendor
+/storage/*.key
+.env
+.phpunit.result.cache
+
+# Node / Vue
+/frontend/node_modules
+/frontend/dist
+/frontend/.env
+
+# Docker
+/mysql_data
+**/node_modules
+**/vendor
+**/.env
+docker-compose.override.yml
+
+# System files
+.DS_Store
+Thumbs.db
+.idea
+.vscode
